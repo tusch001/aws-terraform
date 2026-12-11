@@ -1,0 +1,6 @@
+services:
+  floci:
+    image: floci/floci:latest
+    container_name: aws-floci
+    ports:
+      - "127.0.0.1:4566:4566"

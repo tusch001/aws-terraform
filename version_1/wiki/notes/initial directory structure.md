@@ -1,0 +1,13 @@
+bin/
+environments/
+gen/
+ modules/
+ sshLoginKeys/
+ tpl/
+.gitignore
+compose.yaml
+config.auto.tfvars
+main.tf
+outputs.tf
+providers.tf
+variables.tf
